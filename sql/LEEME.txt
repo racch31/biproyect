@@ -1,0 +1,14 @@
+Scripts de Oracle en el orden en que se ejecutan (esquema CF2).
+
+01_stage.sql            Verificación del área de stage
+02_dimensiones.sql      Creación y carga de las dimensiones, con la limpieza y transformación
+03_hecho.sql            Creación de la tabla de hechos H_PRODUCTO con sus particiones y su carga
+04_validaciones.sql     Pruebas del ETL e integridad referencial
+05_metadatos.sql        Metadatos técnicos en el diccionario de datos
+06_implementacion.sql   Vista materializada MV_VENTAS, índices bitmap y planes de ejecución
+07_explotacion.sql      Respuestas a las preguntas de Montpawn
+08_sql_analitico.sql    Consultas adicionales con SQL analítico (A1 a A5)
+09_apex_vistas.sql      Vistas que alimentan la aplicación APEX y el dashboard de KPI
+10_export_tableau.sql   Consulta del archivo de entrada para Tableau
+11_consultas_extra.sql  Pregunta 6 por región y nivel, y SQL analítico B6 a B9
+12_evidencia.sql        Consultas de evidencia de las cifras citadas en el reporte
